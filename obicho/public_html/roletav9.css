@@ -1,0 +1,238 @@
+:root {
+  --wheelWidth: 600px;
+  --itemWidth: 70px;
+  --clr-text: #000;
+  --spin-duration: 3s;
+  --clr-1: #b00;
+  --clr-2: #ffffff;
+  --clr-3: #b00;
+  --clr-4: #ffffff;
+  --clr-5: #b00;
+  --clr-6: #ffffff;
+  --clr-7: #b00;
+  --clr-8: #ffffff;
+  --clr-9: #b00;
+  --clr-10: #ffffff;
+  --clr-11: #b00;
+  --clr-12: #ffffff;
+  --clr-13: #b00;
+  --clr-14: #ffffff;
+  --clr-15: #b00;
+  --clr-16: #ffffff;
+  --clr-17: #b00;
+  --clr-18: #ffffff;
+  --clr-19: #b00;
+  --clr-20: #ffffff;
+  --clr-21: #b00;
+  --clr-22: #ffffff;
+  --clr-23: #b00;
+  --clr-24: #ffffff;
+  --clr-25: #b00;
+}
+
+.wheel {
+  position: relative;
+}
+
+.wheel-inner {
+  color: #000;
+  width: var(--wheelWidth);
+  height: var(--wheelWidth);
+  background: rgba(0 0 0 / .1);
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  background-color: #FDD880;
+  outline: solid 10px #FDD880;
+  box-shadow: 0 29px 50px rgb(0 0 0 / .3);
+}
+
+.wheel-inner::before {
+  content: "";
+  background: radial-gradient(circle, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 1) 100%);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  mix-blend-mode: multiply;
+}
+
+.wheel-item {
+  width: var(--itemWidth);
+  height: var(--wheelWidth);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  position: absolute;
+  clip-path: polygon(96% 0, 50% 48%, 4% 0);
+}
+
+.wheel-item .text {
+  transform: rotate(-90deg) translateX(-100%);
+  color: #fff;
+  max-width: 40%;
+  position: relative;
+  z-index: 200;
+}
+
+/* Ajuste o número de itens na roleta (de 10 para 25) */
+.wheel-item.one {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-1);
+  transform: rotate(calc(360deg / 25 * 1 - (360deg / 50)));
+}
+.wheel-item.two {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-2);
+  transform: rotate(calc(360deg / 25 * 2 - (360deg / 50)));
+}
+.wheel-item.three {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-3);
+  transform: rotate(calc(360deg / 25 * 3 - (360deg / 50)));
+}
+.wheel-item.four {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-4);
+  transform: rotate(calc(360deg / 25 * 4 - (360deg / 50)));
+}
+.wheel-item.five {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-5);
+  transform: rotate(calc(360deg / 25 * 5 - (360deg / 50)));
+}
+.wheel-item.six {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-6);
+  transform: rotate(calc(360deg / 25 * 6 - (360deg / 50)));
+}
+.wheel-item.seven {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-7);
+  transform: rotate(calc(360deg / 25 * 7 - (360deg / 50)));
+}
+.wheel-item.eight {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-8);
+  transform: rotate(calc(360deg / 25 * 8 - (360deg / 50)));
+}
+.wheel-item.nine {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-9);
+  transform: rotate(calc(360deg / 25 * 9 - (360deg / 50)));
+}
+.wheel-item.ten {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-10);
+  transform: rotate(calc(360deg / 25 * 10 - (360deg / 50)));
+}
+.wheel-item.eleven {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-11);
+  transform: rotate(calc(360deg / 25 * 11 - (360deg / 50)));
+}
+.wheel-item.twelve {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-12);
+  transform: rotate(calc(360deg / 25 * 12 - (360deg / 50)));
+}
+.wheel-item.thirteen {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-13);
+  transform: rotate(calc(360deg / 25 * 13 - (360deg / 50)));
+}
+.wheel-item.fourteen {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-14);
+  transform: rotate(calc(360deg / 25 * 14 - (360deg / 50)));
+}
+.wheel-item.fifteen {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-15);
+  transform: rotate(calc(360deg / 25 * 15 - (360deg / 50)));
+}
+.wheel-item.sixteen {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-16);
+  transform: rotate(calc(360deg / 25 * 16 - (360deg / 50)));
+}
+.wheel-item.seventeen {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-17);
+  transform: rotate(calc(360deg / 25 * 17 - (360deg / 50)));
+}
+.wheel-item.eighteen {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-18);
+  transform: rotate(calc(360deg / 25 * 18 - (360deg / 50)));
+}
+.wheel-item.nineteen {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-19);
+  transform: rotate(calc(360deg / 25 * 19 - (360deg / 50)));
+}
+.wheel-item.twenty {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-20);
+  transform: rotate(calc(360deg / 25 * 20 - (360deg / 50)));
+}
+.wheel-item.twenty-one {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-21);
+  transform: rotate(calc(360deg / 25 * 21 - (360deg / 50)));
+}
+.wheel-item.twenty-two {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-22);
+  transform: rotate(calc(360deg / 25 * 22 - (360deg / 50)));
+}
+.wheel-item.twenty-three {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-23);
+  transform: rotate(calc(360deg / 25 * 23 - (360deg / 50)));
+}
+.wheel-item.twenty-four {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-24);
+  transform: rotate(calc(360deg / 25 * 24 - (360deg / 50)));
+}
+.wheel-item.twenty-five {
+  left: calc(50% - (var(--itemWidth) / 2));
+  background: var(--clr-25);
+  transform: rotate(calc(360deg / 25 * 25 - (360deg / 50)));
+}
+
+.spin-roleta {
+  width: 150px;
+  height: 150px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 0;
+  font-size: 2em;
+  font-weight: bold;
+  background-color: #fff;
+  box-shadow: 0 10px 15px rgb(0 0 0 /.15);
+  color: var(--clr-text);
+  transition: cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.3s transform;
+  cursor: pointer;
+}
+
+.spin-roleta:hover {
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+.marker {
+  width: 50px;
+  height: 35px;
+  clip-path: polygon(50% 0%, 100% 0%, 100% 100%, 35% 100%, 0% 50%);
+  background: #fff;
+  position: absolute;
+  right: -10%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 200;
+  box-shadow: 0 10px 15px rgb(0 0 0 / 1);
+}

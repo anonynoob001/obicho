@@ -1,0 +1,12 @@
+.bg-zinc-950 {
+    background-color: #00352f !important;
+}
+.to-zinc-900 {
+    --tw-gradient-to: #024e46 !important;
+}
+.from-zinc-950 {
+    --tw-gradient-from: #024e46 !important;
+}
+.bg-zinc-900 {
+    background-color: #00352f !important;
+}

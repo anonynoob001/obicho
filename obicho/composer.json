@@ -1,0 +1,32 @@
+{
+    "name": "alexandrexandecar/template",
+    "autoload": {
+        "psr-4": {
+            "app\\": "app/"
+        },
+        "files":[
+            "app/framework/helpers/helpers.php"
+        ]
+    },
+    "scripts":{
+        "server":"php -S localhost:8000 -t public"
+    },
+    "authors": [
+        {
+            "name": "Alexandre Cardoso",
+            "email": "xandecar@hotmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.4",
+        "bramus/router": "^1.6",
+        "sonata-project/google-authenticator": "^2.3",
+        "mercadopago/dx-php": "2.5.5",
+        "pagseguro/pagseguro-php-sdk": "^4.2",
+        "correios/correios-calculate": "^1.0",
+        "sunra/php-simple-html-dom-parser": "^1.5"
+    },
+    "config":{
+        "process-timeout":0
+    }
+}

@@ -1,0 +1,444 @@
+/* RESPONSIVO */
+
+@media (max-width: 1230px) {
+  /* MODAL - BANK */
+  .modal.modal-bank .modal-content {
+    height: 100% !important;
+  }
+  .modal-body-bank {
+    overflow: auto !important;
+    height: 100% !important;
+  }
+  .modal-bank .modal-footer .buttons-footer {
+    display: flex !important;
+  }
+  .container-payment-deposit {
+    display: none !important;
+  }
+  .modal-bank .notice-deposit {
+    align-items: center !important;
+  }
+  .modal-bank .notice-deposit .title-notice>h1 {
+    line-height: 30px !important;
+  }
+  .modal-bank .notice-deposit .title-notice {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+}
+
+@media (max-width: 1200px) {
+  /* Estilos para desktops - GAME */
+  /* HEADER - GAME */
+
+  /* GRUPOS - GAME */
+  .content-select-animal {
+    height: 80px !important;
+    width: calc(100% / 5 - 10px) !important;
+    margin: 5px !important;
+  }
+
+  .img-select-animal p.title {
+    font-size: 14px !important;
+  }
+
+  .img-select-animal p.number {
+    font-size: 50px !important;
+    letter-spacing: -5px !important;
+    top: 0px !important;
+  }
+}
+
+@media (max-width: 1100px) {
+  /* BTN STEP - GAME */
+  .next-step-mobile {
+    display: block !important;
+  }
+
+  .next-step-mobile .next-step .btn-next {
+    margin: 5px !important;
+    padding: 12px 32px !important;
+    width: unset !important;
+  }
+
+  .next-step-desktop {
+    display: none !important;
+  }
+
+  /* Estilos para tablets - GAME */
+  .main-games {
+    width: 100% !important;
+  }
+
+  /* Sessões das etapas - GAME */
+  #stepsGames {
+    padding: 20px 35px 35px !important;
+  }
+
+  /* LATERAL MENU - GAME */
+  #sideMenu {
+    display: none !important;
+    transform: translateX(-300px) !important;
+    position: fixed !important;
+    z-index: 13 !important;
+    transition: transform 0.5s ease !important;
+    position: fixed !important;
+  }
+
+  #sideMenu.active {
+    transform: translateX(0) !important;
+    display: block !important;
+  }
+
+  .logo-menu {
+    display: none !important;
+  }
+
+  .options-user.mobile {
+    justify-content: start !important;
+    padding: 30px 20px !important;
+    width: max-content !important;
+  }
+
+  .bg-mobile {
+    background: #05051270 !important;
+    -webkit-backdrop-filter: blur(5px) !important;
+    backdrop-filter: blur(5px) !important;
+    width: 100% !important;
+    height: 100vh !important;
+    position: absolute !important;
+  }
+
+  /* HEADER STEPS - GAME */
+  .header-steps {
+    margin: 35px 0px 15px !important;
+  }
+
+  /* HEADER - GAME */
+  .header-user {
+    padding: 15px 30px !important;
+    margin-bottom: 0px !important;
+  }
+
+  .content-header {
+    display: none !important;
+  }
+
+  .content-header.mobile {
+    display: flex !important;
+  }
+
+  .options-user.mobile {
+    display: flex !important;
+  }
+
+  /* GRUPOS - GAME */
+  .content-select-animal {
+    height: 80px !important;
+    width: calc(100% / 5 - 10px) !important;
+    margin: 5px !important;
+  }
+
+  .img-select-animal p.title {
+    font-size: 14px !important;
+  }
+
+  .img-select-animal p.number {
+    font-size: 50px !important;
+    letter-spacing: -5px !important;
+    left: -2.5px !important;
+  }
+
+  .img-select-animal p.sequencial {
+    font-size: 12px !important;
+  }
+
+  /* MODALIDADES - GAME */
+  .content-modalities {
+    overflow-x: auto !important;
+    padding: 15px 0 !important;
+    max-height: 300px !important;
+    /* flex-wrap: nowrap !important; */
+  }
+
+  /* NAVEGADOR - GAME */
+  .container-list-items {
+    left: 0px !important;
+    border-radius: 0px !important;
+  }
+
+}
+
+@media (max-width: 830px) {
+    .modal-users .modal-content {
+      height: 100% !important;
+      width: 100% !important;
+    }
+    .modal-users .modal-content .modal-body {
+      overflow: auto !important;
+      height: 100% !important;
+      padding-right: 20px !important;
+    }
+}
+
+@media (max-width: 767px) {
+  .modal.modal-success {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    position: absolute;
+    z-index: 15;
+    right: 0% !important;
+    overflow: auto;
+    /* display: none; */
+  }
+  /* Estilos para dispositivos móveis - GAME */
+
+  /* LOGO - GAME */
+  .content-header .img-logo img[alt="JOGO DO BICHO ONLINE - APOSTAR"] {
+    width: 80px !important;
+  }
+
+  #menuBurguer {
+    width: 25px !important;
+  }
+
+  #menuBurguer .menu-burguer-lines {
+    height: 3px !important;
+    margin: 3px 0 !important;
+  }
+
+  #verifyLinesBurguers.active ~ .menu-burguer-lines:nth-of-type(1) {
+    transform: rotatez(45deg) translate(6px, 0px) !important;
+  }
+
+  #verifyLinesBurguers.active ~ .menu-burguer-lines:nth-of-type(3) {
+    transform: translate(12px, -6px) rotatez(45deg) !important;
+  }
+
+
+  /* LATERAL MENU - GAME */
+  #sideMenu {
+    max-width: unset !important;
+  }
+
+  .container-menu {
+    max-width: unset !important;
+  }
+
+  /* HEADER */
+  .header-games {
+    margin: 25px 10px 10px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+
+  .content-also {
+    justify-content: center !important;
+  }
+
+  .content-favorite {
+    text-align: center !important;
+  }
+
+  .favorite-games {
+    justify-content: center !important;
+  }
+
+  /* GRUPOS - GAME */
+  .content-select-animal {
+    height: 80px !important;
+    width: calc(100% / 5 - 5px) !important;
+    margin: 2px !important;
+  }
+
+  .img-select-animal p.title {
+    font-size: 12px !important;
+    top: 5px !important;
+  }
+
+  .img-select-animal p.number {
+    font-size: 50px !important;
+    letter-spacing: -5px !important;
+    left: -2.5px !important;
+    bottom: 15px !important;
+  }
+
+  .img-select-animal .content-sequencial {
+    display: none !important;
+  }
+
+  /* TECLADO - GAME */
+  .container-select-numbers {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-wrap: wrap-reverse !important;
+  }
+
+  .btn.btn-keyboard,.btn.btn-randomize,.btn.backspace {
+    width: 60px !important;
+    height: 60px !important;
+    padding: 10px !important;
+    font-size: 1.5rem !important;
+  }
+
+
+  /* LOTERIAS - GAME */
+  .container-lotteries-game {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .content-name-lotterie {
+    margin: 5px 0 !important;
+  }
+
+  .item-checkbox {
+    margin: 20px 5px !important;
+  }
+
+  .content-available-times {
+    margin: 0px !important;
+    /* flex-wrap: nowrap !important; */
+    height: auto !important;
+    max-height: none !important;
+    overflow-x: auto !important;
+  }
+
+  /* APOSTAR - GAME */
+  .content-purchase {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+
+  .content-final {
+    justify-content: center !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .item-purchase.value-bet input {
+    width: 100% !important;
+  }
+
+  .item-purchase label[for='divideStakes'] {
+    font-size: 0.8rem !important;
+  }
+  /* NAVEGAÇÃO BETS - GAME */
+  #listItemsGame {
+    height: 150px !important;
+  }
+
+  .container-bets {
+    width: 100% !important;
+  }
+
+  .container-list-items {
+    flex-direction: column !important;
+    border-radius: 0px !important;
+    left: 0px !important;
+    border-top: 2px solid #fff !important;
+  }
+
+  .container-bets {
+    width: 100% !important;
+    justify-content: space-between !important;
+  }
+
+  .content-amount {
+    border-top: 2px solid #302e50 !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    padding: 5px 0px !important;
+  }
+}
+
+/* SMALL MOBILE - GAME */
+
+@media (max-width: 490px) {
+  /* MODAL - LOGIN */
+  .modal-login {
+    padding: 10px 5px !important;
+  }
+  /* GAME - GAME */
+  #stepsGames {
+    padding: 20px 10px !important;
+  }
+
+  .main-games {
+    padding: 0px !important;
+  }
+
+  /* HEADER STEPS - GAME */
+  .header-steps {
+    margin: 0 10px 15px !important;
+  }
+  .name-progress {
+    /* font-size: 8px !important; - GAME */
+    display: none !important;
+  }
+
+  .btn.btn-keyboard,.btn.btn-randomize,.btn.backspace {
+    width: 55px !important;
+    height: 55px !important;
+    font-size: 1.3rem !important;
+  }
+
+  /* MODAL POULE - GAME */
+  .modal.modal-success {
+    padding: 5px !important;
+  }
+  .modal.modal-success .modal-content {
+    padding: 10px !important;
+    border-radius: 5px !important;
+  }
+
+  .modal.modal-success  .header-list-purchase {
+    flex-wrap: wrap !important;
+    justify-content: space-around !important;
+  }
+
+  .modal-body .container-info-purchase {
+    padding: 10px !important;
+  }
+  .container-list-purchase {
+    padding: 10px !important;
+  }
+
+  .content-amount {
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+  }
+
+  /* MODAL BANK */
+  .modal-bank .header-stages {
+    flex-direction: column-reverse !important;
+    align-items: center !important;
+  }
+  .modal-bank .header-stages span {
+    width: revert !important;
+    align-self: center !important;
+    border-bottom: none !important;
+  }
+  .modal-bank .modal-title .content-modal-title:first-child {
+    justify-content: flex-end !important;
+  }
+  .modal-bank .modal-title .title-modal {
+    display: none !important;
+  }
+  .modal-bank .modal-content {
+    padding: 10px 15px !important;
+  }
+}
+
+@media (max-width: 490px) {
+  #listItemsGame {
+    height: 180px !important;
+  }
+}

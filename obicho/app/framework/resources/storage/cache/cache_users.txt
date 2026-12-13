@@ -1,0 +1,1 @@
+[{"id":1,"usuario":"chapeu","email":"chapeu@gmail.com","password":"$2y$10$CILEY9W2u\/7TXz6d1RlNyuSbfu6CSPcmBZWF.TCe.YT\/3ARA0Lwlm","is_admin":0,"credits":0,"recharges":0,"updated_at":"","created_at":""}]
